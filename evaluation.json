@@ -1,0 +1,11 @@
+{
+  "explicit_reasoning": true,
+  "structured_output": true,
+  "tool_separation": true,
+  "conversation_loop": true,
+  "instructional_framing": true,
+  "internal_self_checks": true,
+  "reasoning_type_awareness": true,
+  "fallbacks": true,
+  "overall_clarity": "Strong on all nine rubric criteria. The prompt enforces a single-block-per-turn protocol (REASONING / FUNCTION_CALL / FINAL_ANSWER), tags every reasoning block with REASONING_TYPE, mandates a calc-based self-check before FINAL_ANSWER, defines explicit fallback behavior for tool errors and uncertainty, and ships with a worked multi-turn example. The strict FINAL_ANSWER JSON schema (including a self_check object) makes the output trivially parseable and validatable. Minor risk: the model could still skip the self-check step on a long context; mitigated by the explicit 'before emitting FINAL_ANSWER you MUST' phrasing."
+}
